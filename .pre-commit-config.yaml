@@ -24,7 +24,7 @@ repos:
       - id: detect-private-key
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.16.10
+    rev: v0.17.7
     hooks:
       - id: ruff
         args: [--fix]
@@ -38,7 +38,7 @@ repos:
   # Lint the machinery itself — the shell scripts and GitHub Actions workflows
   # this template is built from. Versions kept current by Dependabot.
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
         # -x follows sourced files (plugins/base/scripts/lib.sh) via the
